@@ -1,0 +1,34 @@
+{
+	"required": true,
+	"package": "dev.lyn1.mymod.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"ExampleClientMixin",
+		"fight.LocalPlayerSprintMixin",
+		"input.DeltaTrackerTimerAccessor",
+		"input.InputConstantsMixin",
+		"input.KeyMappingAccessor",
+		"input.KeyboardHandlerEchoMixin",
+		"input.KeyboardHandlerInvoker",
+		"input.MinecraftFrameMixin",
+		"input.MouseHandlerEchoMixin",
+		"input.MouseHandlerInvoker",
+		"jumpreset.ClientPacketListenerMixin",
+		"jumpreset.ClientboundSetEntityMotionPacketMixin",
+		"jumpreset.GameRendererAccessor",
+		"jumpreset.LivingEntityAccessor",
+		"jumpreset.LivingEntityJumpMixin",
+		"jumpreset.LocalPlayerAccessor",
+		"jumpreset.PlayerAccessor",
+		"target.MultiPlayerGameModeMixin",
+		"selftest.ChatScreenAccessor",
+		"selftest.CreateWorldScreenInvoker",
+		"selftest.MinecraftKeybindsMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

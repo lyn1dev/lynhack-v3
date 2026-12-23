@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "mymod",
+	"version": "${version}",
+	"name": "My Mod",
+	"description": "A client-side Fabric mod.",
+	"authors": [
+		"lyn1"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/mymod/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.lyn1.mymod.MyModClient"
+		],
+		"modmenu": [
+			"dev.lyn1.mymod.config.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		"mymod.client.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*",
+		"yet_another_config_lib_v3": ">=3.8.1"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}
